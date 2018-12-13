@@ -2,9 +2,9 @@
 ***
 
 ## Presentación
-NIC19 es un proyecto creado por Risko S.A., especialmente diseñado para realizar la valoración y proyección de las obligaciones por beneficios definidos, siguiendo los lineamientos de la norma internacional de contabilidad NIC19.
+Risko-NIC19 es un proyecto creado por Risko S.A., especialmente diseñado para realizar la valoración y proyección de las obligaciones por beneficios definidos, siguiendo los lineamientos de la norma internacional de contabilidad NIC19.
 
-NIC19 es un programa sólido, producto de años de experiencia en consultoría actuarial y cálculo de reservas para  jubilaciones y desahucios en cientos de empresas. Es un programa versatil que se puede ajustar al perfil de cada uno de nuestros clientes, desde pequeñas hasta grandes empresas actuando en diferentes sectores productivos.
+Risko-NIC19 es un programa sólido, producto de años de experiencia en consultoría actuarial y cálculo de reservas para  jubilaciones y desahucios en cientos de empresas. Es un programa versatil que se puede ajustar al perfil de cada uno de nuestros clientes, desde pequeñas hasta grandes empresas actuando en diferentes sectores productivos.
 
 ## Modelo actuarial
 Nuestro modelo actuarial para la NIC19 está elaborado bajo estandares de desarrollo de software sólidos, nuestro diseño de arquitectura es coherente y sustentable. La tecnología matemática utilizada está validada y respaldada a nivel internacional.
