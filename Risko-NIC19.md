@@ -7,9 +7,9 @@ Risko-NIC19 es un proyecto creado por Risko S.A., especialmente diseñado para r
 Risko-NIC19 es un programa sólido, producto de años de experiencia en consultoría actuarial y cálculo de reservas para  jubilaciones y desahucios en cientos de empresas. Es un programa versatil que se puede ajustar al perfil de cada uno de nuestros clientes, desde pequeñas hasta grandes empresas actuando en diferentes sectores productivos.
 
 ## Modelo actuarial
-Nuestro modelo actuarial para la NIC19 está elaborado bajo estandares de desarrollo de software sólidos, nuestro diseño de arquitectura es coherente y sustentable. La tecnología matemática utilizada está validada y respaldada a nivel internacional.
+Nuestro modelo actuarial para la NIC19 está elaborado bajo sólidos estándares de desarrollo de software, nuestro diseño de arquitectura es coherente y sustentable. La tecnología matemática utilizada está validada y respaldada a nivel internacional conforme a las mejores prácticas.
 
-Para la estimación de reservas por diferentes beneficios disponemos de tablas de rotación ajustadas a la medida y modelos de transición que dependen de perfil de cada individuo, permitiendo así generar un modelo versatil y adecuadamente ajustado.
+Para la estimación de reservas por diferentes beneficios disponemos de tablas de rotación ajustadas a la medida y modelos de transición que dependen del perfil de cada individuo, permitiendo así generar un modelo versatil y adecuadamente ajustado a la realidad de cada uno de nuestros clientes.
 
 ## Empresa y experiencia
 Risko S.A. es una empresa ecuatoriana especialista en el estudio y administración del Riesgo. El equipo que la comforma posee una amplia experiencia en el campo actuarial y formación técnica solida. Tenemos experiencia desarrollando estudios de riesgo para la valoración de fondos de pensiones, seguros de vida y otros ramos, estimación de reservas, análisis de solvencia, estudio de eventos extremos y tarificación a medida, consultoría en manejo y administración de datos e inteligencia de negocios, desarrollo de aplicaciones estadísticas, financieras con diferentes propósitos, consultoría técnica y científica en temas relacionados a finanzas y ciencias actuariales.
