@@ -17,7 +17,7 @@ Risko S.A. es una empresa ecuatoriana especialista en el estudio y administraci�
 Tenemos experiencia desarrollando estudios de riesgo para la valoración de fondos de pensiones, seguros de vida y otros ramos, estimación de reservas, análisis de solvencia, estudio de eventos extremos y tarificación a medida, consultoría en manejo y administración de datos e inteligencia de negocios, desarrollo de aplicaciones estadísticas, financieras con diferentes propósitos, consultoría técnica y científica en temas relacionados a finanzas y ciencias actuariales.
 
 Risko S.A.  
-E10-80, Av. 12 de Octubre y Lizardo García.  
+Av. 12 de Octubre E10-80 y Lizardo García.  
 Edificio Alto Aragón, Piso 6, Oficina 6B.  
 Quito, Ecuador  
 Tel: (593)3230221  
