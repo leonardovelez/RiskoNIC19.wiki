@@ -14,7 +14,7 @@ Para la estimación de reservas por diferentes beneficios disponemos de tablas d
 ## Empresa y experiencia
 Risko S.A. es una empresa ecuatoriana especialista en el estudio y administración del riesgo. Nuestro equipo posee una amplia experiencia y formación sólida en el campo actuarial. 
 
-Hemos desarrollado estudios de riesgo, financieros y actuariales para la valoración de fondos de pensiones, seguros de vida y otros ramos de seguros. Realizamos estimación de reservas, análisis de solvencia, estudio de eventos extremos y tarificación a medida, consultoría en manejo y administración de datos e inteligencia de negocios, desarrollo de aplicaciones estadísticas, financieras con diferentes propósitos, consultoría técnica y científica en temas relacionados a finanzas y ciencias actuariales.
+Hemos desarrollado estudios de riesgo, financieros y actuariales para la valoración de fondos de pensiones, seguros de vida y otros ramos de seguros. Realizamos estimación de reservas, análisis de solvencia, optimización de portafolio, estudio de eventos extremos y tarificación a medida, consultoría en manejo y administración de datos, inteligencia de negocios, desarrollo de aplicaciones y modelos estadísticos, financieras con diferentes propósitos, consultoría técnica y científica en temas relacionados a finanzas y ciencias actuariales.
 
 Risko S.A.  
 Av. 12 de Octubre E10-80 y Lizardo García.  
