@@ -7,7 +7,7 @@ Risko-NIC19 es un proyecto creado por Risko S.A., especialmente diseñado para r
 Risko-NIC19 es un programa sólido, producto de años de experiencia en consultoría actuarial y cálculo de reservas para  jubilaciones y desahucios en cientos de empresas. Es un programa versatil que se puede ajustar al perfil de cada uno de nuestros clientes, desde pequeñas hasta grandes empresas actuando en diferentes sectores productivos.
 
 ## Modelo actuarial
-Nuestro modelo actuarial para la NIC19 está elaborado bajo sólidos estándares de desarrollo de software, nuestro diseño de arquitectura es coherente y sustentable. La tecnología matemática utilizada está validada y respaldada a nivel internacional conforme a las mejores prácticas.
+Nuestro modelo actuarial para NIC19 está elaborado bajo sólidos estándares de desarrollo de software, nuestro diseño de arquitectura es coherente y sustentable. La tecnología matemática utilizada está validada y respaldada a nivel internacional conforme a las mejores prácticas.
 
 Para la estimación de reservas por diferentes beneficios disponemos de tablas de rotación ajustadas a la medida y modelos de transición que dependen del perfil de cada individuo, permitiendo así generar un modelo versátil y adecuadamente ajustado a la realidad de cada uno de nuestros clientes.
 
